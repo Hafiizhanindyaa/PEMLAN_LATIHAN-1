@@ -9,7 +9,7 @@ class bujurSangkar extends bidangDuaDimensi {
     @Override
     public void luas() {
         int luas = this.sisi * this.sisi;
-        System.out.println(luas);
+        System.out.println("Luas : " + luas);
     }
 
 }

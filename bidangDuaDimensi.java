@@ -6,7 +6,7 @@ class bidangDuaDimensi {
     }
 
     public void info() {
-        System.out.println(this.nama);
+        System.out.println("Nama : " + this.nama);
     }
 
     public void luas(){}

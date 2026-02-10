@@ -9,6 +9,6 @@ class Lingkaran extends bidangDuaDimensi{
     @Override
     public void luas() {
         double luas = Math.PI * jari * jari;
-        System.out.println(luas);
+        System.out.println("Luas : " + luas);
     }
 }
